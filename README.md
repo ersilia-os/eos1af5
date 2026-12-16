@@ -29,7 +29,7 @@ Last packaged on 2026-11-03.
 Below are the **Output Columns** of the model:
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| log10_passive_permeability | float | high | Log10 of passive permeability |
+| log10_passive_permeability | float | low | Negative log10 of Caco-2 apparent permeability (Papp in cm/s); higher values mean lower permeability |
 
 
 ### Source and Deployment
